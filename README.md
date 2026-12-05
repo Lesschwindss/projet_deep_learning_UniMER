@@ -15,7 +15,7 @@ L'ensemble des expériences est mené en **modalité textuelle uniquement** (san
 ```text
 .
 ├── notebooks/               # Notebooks d'entraînement et d'évaluation (V1 à V5 + MOSI)
-├── inference/               # Scripts autonomes de chargement depuis Hugging Face et d'évaluation
+├── chargement_et_eval/      # Notebooks de chargement des modèles entrainées depuis Hugging Face et d'évaluation de leurs performances (voir la fin du readme afin de connaitre la marche à suivre pour les faire fonctionner)
 ├── requirements.txt         # Dépendances Python de l'environnement
 └── README.md                # Présentation de la démarche, protocoles et résultats
 ```
