@@ -2,7 +2,7 @@
 
 **Auteur :** \
 Lucas SCHWINDENHAMMER \
-Arthur BROUCHON \
+Arthur BROUCHON
 
 Ce dépôt présente une démarche d'initiation à la recherche autour de l'architecture **UniMER** (*Unified Multilingual Emotion Recognition with Prototype-Guided Attention Pooling*, Qin & Anastasiu, EMNLP 2026), avec une extension vers l'analyse de sentiments sur **CMU-MOSI** issue de l'article **DEVA** (*Enriching Multimodal Sentiment Analysis through Textual Emotional Descriptions of Visual-Audio Content*, Wu et al., AAAI 2025).
 
